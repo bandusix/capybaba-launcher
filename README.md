@@ -1,6 +1,6 @@
-# Capybaba TV Launcher — TV Launcher for Android TV, Google TV & TV Box
+# TV Launcher Capybaba — TV Launcher for Android TV, Google TV & TV Box
 
-![Capybaba TV Launcher — TV Launcher for Android TV, Google TV & TV Box](images/en/header.webp)
+![TV Launcher Capybaba — TV Launcher for Android TV, Google TV & TV Box](images/en/header.webp)
 
 <!-- lang:start -->
 <p align="center">
@@ -21,7 +21,7 @@
 > 🌐 **Website:** **[capybaba.io/launcher](https://capybaba.io/launcher)**  
 > 🔒 **[Privacy Policy](https://capybaba.io/policy/launcher/privacy/en.html)** · **[Terms](https://capybaba.io/policy/launcher/terms/en.html)** · ✉️ **info@capybaba.io**
 
-**Capybaba TV Launcher** is a clean, ultra-light TV launcher (home screen) for Android TV, Google TV and TV boxes: instant, fast and smooth. It is shipped as an **APK under 2 MB**, with **no ads and no account**. It runs from **Android 7.1 (API 25)** up, and brings **Favorites, folders and icon packs**, a **Play Next row that follows the app you focus**, **one search for installed apps, Google Play apps and the web** (with **voice input** and **where-to-watch cards**), a **browser built for the remote** that finds videos on web pages, a **full-screen TV player** with subtitles, speed and resume, **live Radio** with background playback, **Weather, Clock and 2048 widgets**, **custom image and video wallpapers**, **PIN lock, hidden apps and SafeSearch**, **remote button shortcuts**, **layout backup and restore**, and **73 languages including right-to-left**.
+**TV Launcher Capybaba** is a clean, ultra-light TV launcher (home screen) for Android TV, Google TV and TV boxes: instant, fast and smooth. It is shipped as an **APK under 2 MB**, with **no ads and no account**. It runs from **Android 7.1 (API 25)** up, and brings **Favorites, folders and icon packs**, a **Play Next row that follows the app you focus**, **one search for installed apps, Google Play apps and the web** (with **voice input** and **where-to-watch cards**), a **browser built for the remote** that finds videos on web pages, a **full-screen TV player** with subtitles, speed and resume, **live Radio** with background playback, **Weather, Clock and 2048 widgets**, **custom image and video wallpapers**, **PIN lock, hidden apps and SafeSearch**, **remote button shortcuts**, **layout backup and restore**, and **73 languages including right-to-left**.
 
 ---
 
