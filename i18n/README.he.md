@@ -1,6 +1,6 @@
-# Capybaba Launcher
+<h1 dir="rtl">⁦Capybaba TV Launcher⁩ — TV Launcher (לאנצ'ר) ל-Android TV ולסטרימרים</h1>
 
-<p align="center"><img src="../images/he/header.webp" alt="Capybaba Launcher" width="100%"></p>
+<p align="center"><img src="../images/he/header.webp" alt="Capybaba TV Launcher — TV Launcher (לאנצ&#x27;ר) ל-Android TV ולסטרימרים" width="100%"></p>
 
 <p align="center">
   🌐 <a href="../README.md" lang="en">English</a> · <a href="README.zh-CN.md" lang="zh-CN">简体中文</a> · <a href="README.zh-TW.md" lang="zh-TW">繁體中文（台灣）</a> · <a href="README.ja.md" lang="ja">日本語</a> · <a href="README.ko.md" lang="ko">한국어</a> · <a href="README.es-ES.md" lang="es-ES">Español (España)</a> · <a href="README.es-419.md" lang="es-419">Español (Latinoamérica)</a> · <a href="README.pt-BR.md" lang="pt-BR">Português (Brasil)</a> · <a href="README.fr.md" lang="fr">Français</a> · <a href="README.de.md" lang="de">Deutsch</a> · <a href="README.it.md" lang="it">Italiano</a> · <a href="README.ru.md" lang="ru">Русский</a> · <a href="README.ar.md" lang="ar" dir="rtl">العربية</a> · <a href="README.hi.md" lang="hi">हिन्दी</a> · <a href="README.id.md" lang="id">Bahasa Indonesia</a> · <a href="README.vi.md" lang="vi">Tiếng Việt</a> · <a href="README.th.md" lang="th">ไทย</a> · <a href="README.tr.md" lang="tr">Türkçe</a>
@@ -17,9 +17,9 @@
 
 <div dir="rtl">
 
-**כל מה שצופים בו, במקום אחד ושליו.**
+**לאנצ'ר טלוויזיה נקי וקליל במיוחד לסטרימרים. פחות מ-2 MB, נפתח מיד, מהיר וזורם.**
 
-📦 **[⁦⬇️ APK⁩](../../../raw/main/apk/CapybabaLauncher.apk)**
+📦 **[⁦⬇️ TV Launcher APK⁩](../../../raw/main/apk/CapybabaLauncher.apk)**
 
 [capybaba.io/launcher](https://capybaba.io/launcher) · [פרטיות](https://capybaba.io/policy/launcher/privacy/en.html) · info@capybaba.io
 
@@ -66,9 +66,9 @@
 
 ---
 
-## 📦 APK
+## 📦 ⁦TV Launcher APK⁩
 
-- [⁦⬇️ APK⁩](../../../raw/main/apk/CapybabaLauncher.apk)
+- [⁦⬇️ TV Launcher APK⁩](../../../raw/main/apk/CapybabaLauncher.apk)
 - [⁦📁 APK⁩](../../../tree/main/apk)
 - הגדרות › הגדרה כמסך בית ברירת מחדל
 

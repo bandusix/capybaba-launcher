@@ -1,6 +1,6 @@
-# Capybaba Launcher
+# Capybaba TV Launcher — 电视桌面 · 安卓电视 / 电视盒子 Launcher
 
-![Capybaba Launcher：不到 2MB，极速桌面启动器](../images/zh-CN/header.webp)
+![Capybaba TV Launcher — 电视桌面 · 安卓电视 / 电视盒子 Launcher](../images/zh-CN/header.webp)
 
 <!-- lang:start -->
 <p align="center">
@@ -17,11 +17,11 @@
 </div>
 <!-- lang:end -->
 
-> 📦 **[下载最新版 APK](../../../raw/main/apk/CapybabaLauncher.apk)**  
+> 📦 **[下载 TV Launcher APK](../../../raw/main/apk/CapybabaLauncher.apk)**  
 > 🌐 **官网：** **[capybaba.io/launcher](https://capybaba.io/launcher)**  
 > 🔒 **[隐私政策](https://capybaba.io/policy/launcher/privacy/en.html)** · **[使用条款](https://capybaba.io/policy/launcher/terms/en.html)**（英文）· ✉️ **info@capybaba.io**
 
-一个干净、轻快的电视桌面，适用于 Android TV、Google TV 和电视盒子。**安装包不到 2 MB**，**没有广告、无需账号**，支持 **Android 7.1（API 25）** 及以上。它提供**收藏、文件夹和图标包**，**随焦点应用切换的“继续观看”行**，**一次搜索已装应用、Google Play 应用和网页**（支持**语音输入**和**片源查询卡片**），能在网页中找出视频的**遥控器浏览器**，带字幕、倍速和续播的**全屏电视播放器**，可后台播放的**网络电台**，**天气、时钟和 2048 小组件**，**自定义图片与视频壁纸**，**PIN 码锁、隐藏应用和安全搜索**，**遥控器快捷方式**，**布局备份与恢复**，以及**含从右到左语言在内的 73 种界面语言**。
+**Capybaba TV Launcher** 是简洁、超轻量的电视桌面（TV Launcher），适用于安卓电视（Android TV）、Google TV 和电视盒子，秒开即用、运行快速、丝滑流畅。**安装包不到 2 MB**，**没有广告、无需账号**，支持 **Android 7.1（API 25）** 及以上。它提供**收藏、文件夹和图标包**，**随焦点应用切换的“继续观看”行**，**一次搜索已装应用、Google Play 应用和网页**（支持**语音输入**和**片源查询卡片**），能在网页中找出视频的**遥控器浏览器**，带字幕、倍速和续播的**全屏电视播放器**，可后台播放的**网络电台**，**天气、时钟和 2048 小组件**，**自定义图片与视频壁纸**，**PIN 码锁、隐藏应用和安全搜索**，**遥控器快捷方式**，**布局备份与恢复**，以及**含从右到左语言在内的 73 种界面语言**。
 
 ---
 
@@ -113,7 +113,7 @@
 
 ## 📦 下载与安装
 
-**[⬇️ 下载最新版 APK](../../../raw/main/apk/CapybabaLauncher.apk)** · **[全部版本](../../../tree/main/apk)**
+**[⬇️ 下载 TV Launcher APK](../../../raw/main/apk/CapybabaLauncher.apk)** · **[全部版本](../../../tree/main/apk)**
 
 Capybaba Launcher 以 APK 形式发布，每个新版本都会放进 [apk](../../../tree/main/apk) 目录：`CapybabaLauncher.apk` 始终是最新版，带版本号的文件是各个版本。
 

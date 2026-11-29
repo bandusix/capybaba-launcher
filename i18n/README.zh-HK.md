@@ -1,6 +1,6 @@
-# Capybaba Launcher
+# Capybaba TV Launcher — Android TV 桌面／電視盒子 Launcher
 
-<p align="center"><img src="../images/zh-HK/header.webp" alt="Capybaba Launcher" width="100%"></p>
+<p align="center"><img src="../images/zh-HK/header.webp" alt="Capybaba TV Launcher — Android TV 桌面／電視盒子 Launcher" width="100%"></p>
 
 <p align="center">
   🌐 <a href="../README.md" lang="en">English</a> · <a href="README.zh-CN.md" lang="zh-CN">简体中文</a> · <a href="README.zh-TW.md" lang="zh-TW">繁體中文（台灣）</a> · <a href="README.ja.md" lang="ja">日本語</a> · <a href="README.ko.md" lang="ko">한국어</a> · <a href="README.es-ES.md" lang="es-ES">Español (España)</a> · <a href="README.es-419.md" lang="es-419">Español (Latinoamérica)</a> · <a href="README.pt-BR.md" lang="pt-BR">Português (Brasil)</a> · <a href="README.fr.md" lang="fr">Français</a> · <a href="README.de.md" lang="de">Deutsch</a> · <a href="README.it.md" lang="it">Italiano</a> · <a href="README.ru.md" lang="ru">Русский</a> · <a href="README.ar.md" lang="ar" dir="rtl">العربية</a> · <a href="README.he.md" lang="he" dir="rtl">עברית</a> · <a href="README.hi.md" lang="hi">हिन्दी</a> · <a href="README.id.md" lang="id">Bahasa Indonesia</a> · <a href="README.vi.md" lang="vi">Tiếng Việt</a> · <a href="README.th.md" lang="th">ไทย</a> · <a href="README.tr.md" lang="tr">Türkçe</a>
@@ -15,9 +15,9 @@
 </details>
 </div>
 
-**你想看的一切，都在這裡。**
+**簡潔、超輕巧的 Android TV 桌面 Launcher，專為電視盒子而設。安裝檔不足 2 MB，即開即用，運作快速，流暢順滑。**
 
-📦 **[⬇️ APK](../../../raw/main/apk/CapybabaLauncher.apk)**
+📦 **[⬇️ TV Launcher APK](../../../raw/main/apk/CapybabaLauncher.apk)**
 
 [capybaba.io/launcher](https://capybaba.io/launcher) · [隱私權](https://capybaba.io/policy/launcher/privacy/en.html) · info@capybaba.io
 
@@ -64,9 +64,9 @@
 
 ---
 
-## 📦 APK
+## 📦 TV Launcher APK
 
-- [⬇️ APK](../../../raw/main/apk/CapybabaLauncher.apk)
+- [⬇️ TV Launcher APK](../../../raw/main/apk/CapybabaLauncher.apk)
 - [📁 APK](../../../tree/main/apk)
 - 設定 › 設為預設主畫面
 
