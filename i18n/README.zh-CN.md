@@ -146,15 +146,6 @@ adb install -r <下载的文件>.apk
 
 ---
 
-## 🙌 致谢
-
-- **[AndroidX Media3](https://github.com/androidx/media)** 与 **AndroidX WebKit**（Apache License 2.0）。
-- Google 的 **[Material Symbols](https://github.com/google/material-design-icons)**（Apache License 2.0）。
-- 天气数据来自 **[Open-Meteo](https://open-meteo.com)**；大致定位来自 **ipquery.io**。
-- 片源查询信息来自 **Movie of the Night**。This product uses the TMDB API but is not endorsed or certified by TMDB.
-
----
-
 ## 📄 授权
 
 © Capybaba，保留所有权利。第三方组件按各自的许可证授权。

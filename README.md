@@ -158,15 +158,6 @@ Full details: **[Privacy Policy](https://capybaba.io/policy/launcher/privacy/en.
 
 ---
 
-## 🙌 Credits & Acknowledgements
-
-- **[AndroidX Media3](https://github.com/androidx/media)** and **AndroidX WebKit** (Apache License 2.0).
-- **[Material Symbols](https://github.com/google/material-design-icons)** by Google (Apache License 2.0).
-- Weather data by **[Open-Meteo](https://open-meteo.com)**; approximate location by **ipquery.io**.
-- Where-to-watch information by **Movie of the Night**. This product uses the TMDB API but is not endorsed or certified by TMDB.
-
----
-
 ## 📄 License
 
 © Capybaba. All rights reserved. Third-party components are covered by their own licenses.
