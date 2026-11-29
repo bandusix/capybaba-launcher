@@ -18,7 +18,7 @@
 <!-- lang:end -->
 
 > 📦 **[Download the latest APK](../../releases/latest)**  
-> 🌐 **Website:** **[capybaba.io](https://capybaba.io)**  
+> 🌐 **Website:** **[capybaba.io/launcher](https://capybaba.io/launcher)**  
 > 🔒 **[Privacy Policy](https://capybaba.io/policy/launcher/privacy/en.html)** · **[Terms](https://capybaba.io/policy/launcher/terms/en.html)** · ✉️ **info@capybaba.io**
 
 A clean, light home screen for Android TV, Google TV and TV boxes — shipped as an **APK under 2 MB**, with **no ads and no account**. It runs from **Android 7.1 (API 25)** up, and brings **Favorites, folders and icon packs**, a **Play Next row that follows the app you focus**, **one search for installed apps, Google Play apps and the web** (with **voice input** and **where-to-watch cards**), a **browser built for the remote** that finds videos on web pages, a **full-screen TV player** with subtitles, speed and resume, **live Radio** with background playback, **Weather, Clock and 2048 widgets**, **custom image and video wallpapers**, **PIN lock, hidden apps and SafeSearch**, **remote button shortcuts**, **layout backup and restore**, and **73 languages including right-to-left**.
@@ -153,7 +153,7 @@ Full details: **[Privacy Policy](https://capybaba.io/policy/launcher/privacy/en.
 | Resource | Description |
 |---|---|
 | **[Releases](../../releases)** | APK downloads and release notes |
-| **[Website](https://capybaba.io)** | Capybaba home |
+| **[Website](https://capybaba.io/launcher)** | Capybaba Launcher home page |
 | **[Privacy Policy](https://capybaba.io/policy/launcher/privacy/en.html)** | What is collected, and why |
 | **[Terms](https://capybaba.io/policy/launcher/terms/en.html)** | Terms of use |
 | **info@capybaba.io** | Questions and feedback |

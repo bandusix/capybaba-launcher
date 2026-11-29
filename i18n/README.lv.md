@@ -19,7 +19,7 @@
 
 📦 **[⬇️ APK](../../../releases/latest)**
 
-[capybaba.io](https://capybaba.io) · [Privātums](https://capybaba.io/policy/launcher/privacy/en.html) · info@capybaba.io
+[capybaba.io/launcher](https://capybaba.io/launcher) · [Privātums](https://capybaba.io/policy/launcher/privacy/en.html) · info@capybaba.io
 
 ---
 

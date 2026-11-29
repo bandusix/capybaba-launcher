@@ -19,7 +19,7 @@
 
 📦 **[⬇️ APK](../../../releases/latest)**
 
-[capybaba.io](https://capybaba.io) · [ကိုယ်ရေးကိုယ်တာ](https://capybaba.io/policy/launcher/privacy/en.html) · info@capybaba.io
+[capybaba.io/launcher](https://capybaba.io/launcher) · [ကိုယ်ရေးကိုယ်တာ](https://capybaba.io/policy/launcher/privacy/en.html) · info@capybaba.io
 
 ---
 
