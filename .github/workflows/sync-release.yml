@@ -1,0 +1,75 @@
+# Publishes the APK offered on capybaba.io/launcher as a GitHub release whenever its version changes.
+name: Sync APK release
+
+on:
+  schedule:
+    - cron: "17 */3 * * *" # every 3 hours (UTC)
+  workflow_dispatch: # "Run workflow" button, for an immediate sync
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-apk-release
+  cancel-in-progress: false
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      APK_URL: https://capybaba.b-cdn.net/apk/Capybaba_launcher.latest.apk
+      # SHA-256 of the release signing certificate: debug, test or re-signed builds are refused.
+      SIGNER_SHA256: be78eb8a08ed089375035be41ac80b1afe2b2c8afa51945ae7b38e216ff0e5e1
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - name: Download the website APK
+        run: curl --fail --silent --show-error --location --retry 3 --max-time 300 -o latest.apk "$APK_URL"
+
+      - name: Check the signature and read the version
+        id: apk
+        run: |
+          tools=$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -1)
+          certs=$("$tools/apksigner" verify --print-certs latest.apk)
+          grep -q "certificate SHA-256 digest: $SIGNER_SHA256" <<<"$certs" || { echo "::error::The APK is not signed with the release key"; exit 1; }
+          badging=$("$tools/aapt2" dump badging latest.apk)
+          grep -qx "application-label:'Capybaba Launcher'" <<<"$badging" || { echo "::error::The APK is not Capybaba Launcher"; exit 1; }
+          if grep -q '^application-debuggable' <<<"$badging"; then echo "::error::The APK is debuggable"; exit 1; fi
+          name=$(sed -n "s/^package: .* versionName='\([^']*\)'.*/\1/p" <<<"$badging")
+          code=$(sed -n "s/^package: .* versionCode='\([^']*\)'.*/\1/p" <<<"$badging")
+          version=${name%%_*}
+          [[ $version =~ ^[0-9]+(\.[0-9]+)+$ ]] || { echo "::error::Unexpected version name: $name"; exit 1; }
+          echo "Website APK: version $version, versionCode $code"
+          echo "version=$version" >> "$GITHUB_OUTPUT"
+          echo "code=$code" >> "$GITHUB_OUTPUT"
+
+      - name: Publish a release if the version is new
+        env:
+          VERSION: ${{ steps.apk.outputs.version }}
+          CODE: ${{ steps.apk.outputs.code }}
+        run: |
+          tag="v$VERSION"
+          tags=$(gh release list --limit 200 --json tagName --jq '.[].tagName')
+          if grep -qxF "$tag" <<<"$tags"; then
+            gh release download "$tag" --pattern '*.apk' --output published.apk
+            if cmp -s latest.apk published.apk; then echo "$tag is already published"; exit 0; fi
+            echo "::error::The website APK differs from the published $tag. Raise the version number; nothing was overwritten."
+            exit 1
+          fi
+          newest=$(printf '%s\n' $tags "$tag" | sort -V | tail -1)
+          if [[ $newest != "$tag" ]]; then echo "::warning::The website serves $tag, older than $newest; skipped"; exit 0; fi
+          apk="CapybabaLauncher-$tag.apk"
+          mv latest.apk "$apk"
+          sum=$(sha256sum "$apk" | cut -d' ' -f1)
+          printf '%s\n' \
+            "Download \`$apk\` under **Assets** and install it over the previous version; layout and settings are kept." \
+            "在 **Assets** 下载 \`$apk\`，覆盖安装即可，布局和设置会保留。" \
+            "" \
+            "versionCode: $CODE" \
+            "SHA-256: \`$sum\`" > notes.md
+          gh release create "$tag" "$apk" --title "Capybaba Launcher $tag" --notes-file notes.md --target "$GITHUB_SHA" --latest

@@ -115,7 +115,7 @@
 
 **[⬇️ 下载最新版 APK](../../../releases/latest)** · **[全部版本](../../../releases)**
 
-Capybaba Launcher 以 APK 形式发布，每个新版本都会连同更新说明放在 Releases 页面。请在 **Assets** 里选择以 `.apk` 结尾的文件。GitHub 自动附带的 “Source code” 压缩包只包含这些说明页和图片，不含应用本身。
+Capybaba Launcher 以 APK 形式发布，每个新版本都会放在 Releases 页面。请在 **Assets** 里选择以 `.apk` 结尾的文件。GitHub 自动附带的 “Source code” 压缩包只包含这些说明页和图片，不含应用本身。
 
 ### 在电视上安装
 1. 用电视上的浏览器或文件管理器下载 APK，或用 U 盘拷到电视上。

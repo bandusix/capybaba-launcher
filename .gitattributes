@@ -1,0 +1,4 @@
+# Keep repository settings out of the "Source code" archives GitHub adds to each release.
+.gitattributes export-ignore
+.gitignore export-ignore
+.github export-ignore

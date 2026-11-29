@@ -1,6 +1,10 @@
-# Publish the pages and images only. APKs go to Releases as assets; source never goes here.
+# Publish the pages, images and release sync only. APKs go to Releases as assets; source never goes here.
 *
 !.gitignore
+!.gitattributes
+!.github/
+!.github/workflows/
+!.github/workflows/*.yml
 !README*.md
 !i18n/
 !images/
