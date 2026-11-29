@@ -17,7 +17,7 @@
 
 **ທຸກຢ່າງທີ່ທ່ານເບິ່ງ, ຢູ່ບ່ອນດຽວທີ່ສະຫງົບ.**
 
-📦 **[⬇️ APK](../../../releases/latest)**
+📦 **[⬇️ APK](../../../raw/main/apk/CapybabaLauncher.apk)**
 
 [capybaba.io/launcher](https://capybaba.io/launcher) · [ຄວາມເປັນສ່ວນຕົວ](https://capybaba.io/policy/launcher/privacy/en.html) · info@capybaba.io
 
@@ -66,8 +66,8 @@
 
 ## 📦 APK
 
-- [⬇️ APK](../../../releases/latest)
-- [Releases](../../../releases)
+- [⬇️ APK](../../../raw/main/apk/CapybabaLauncher.apk)
+- [📁 APK](../../../tree/main/apk)
 - ການຕັ້ງຄ່າ › ຕັ້ງເປັນໜ້າຫຼັກໂດຍຄ່າເລີ່ມຕົ້ນ
 
 ---

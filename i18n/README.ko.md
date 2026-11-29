@@ -17,7 +17,7 @@
 
 **보고 싶은 모든 것을, 한곳에서 차분하게.**
 
-📦 **[⬇️ APK](../../../releases/latest)**
+📦 **[⬇️ APK](../../../raw/main/apk/CapybabaLauncher.apk)**
 
 [capybaba.io/launcher](https://capybaba.io/launcher) · [개인정보](https://capybaba.io/policy/launcher/privacy/en.html) · info@capybaba.io
 
@@ -66,8 +66,8 @@
 
 ## 📦 APK
 
-- [⬇️ APK](../../../releases/latest)
-- [Releases](../../../releases)
+- [⬇️ APK](../../../raw/main/apk/CapybabaLauncher.apk)
+- [📁 APK](../../../tree/main/apk)
 - 설정 › 기본 홈으로 설정
 
 ---

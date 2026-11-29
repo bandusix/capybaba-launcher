@@ -17,7 +17,7 @@
 
 **Alt du ser på, på ett rolig sted.**
 
-📦 **[⬇️ APK](../../../releases/latest)**
+📦 **[⬇️ APK](../../../raw/main/apk/CapybabaLauncher.apk)**
 
 [capybaba.io/launcher](https://capybaba.io/launcher) · [Personvern](https://capybaba.io/policy/launcher/privacy/en.html) · info@capybaba.io
 
@@ -66,8 +66,8 @@
 
 ## 📦 APK
 
-- [⬇️ APK](../../../releases/latest)
-- [Releases](../../../releases)
+- [⬇️ APK](../../../raw/main/apk/CapybabaLauncher.apk)
+- [📁 APK](../../../tree/main/apk)
 - Innstillinger › Angi som standard startskjerm
 
 ---

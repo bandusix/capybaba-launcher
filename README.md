@@ -17,7 +17,7 @@
 </div>
 <!-- lang:end -->
 
-> 📦 **[Download the latest APK](../../releases/latest)**  
+> 📦 **[Download the latest APK](../../raw/main/apk/CapybabaLauncher.apk)**  
 > 🌐 **Website:** **[capybaba.io/launcher](https://capybaba.io/launcher)**  
 > 🔒 **[Privacy Policy](https://capybaba.io/policy/launcher/privacy/en.html)** · **[Terms](https://capybaba.io/policy/launcher/terms/en.html)** · ✉️ **info@capybaba.io**
 
@@ -113,9 +113,9 @@ A clean, light home screen for Android TV, Google TV and TV boxes — shipped as
 
 ## 📦 Download & Install
 
-**[⬇️ Download the latest APK](../../releases/latest)** · **[All versions](../../releases)**
+**[⬇️ Download the latest APK](../../raw/main/apk/CapybabaLauncher.apk)** · **[All versions](../../tree/main/apk)**
 
-Capybaba Launcher is distributed as an APK. Each new version is published on the Releases page. Under **Assets**, choose the file ending in `.apk`. The "Source code" archives that GitHub adds automatically contain only these pages and images, not the app.
+Capybaba Launcher is distributed as an APK. Every new version is added to the [apk](../../tree/main/apk) folder: `CapybabaLauncher.apk` is always the newest, and the numbered files keep each version.
 
 ### Install on the TV
 1. Download the APK on the TV with a browser or file manager, or copy it over on a USB drive.
@@ -152,7 +152,7 @@ Full details: **[Privacy Policy](https://capybaba.io/policy/launcher/privacy/en.
 
 | Resource | Description |
 |---|---|
-| **[Releases](../../releases)** | APK downloads and release notes |
+| **[APK](../../tree/main/apk)** | Every APK version |
 | **[Website](https://capybaba.io/launcher)** | Capybaba Launcher home page |
 | **[Privacy Policy](https://capybaba.io/policy/launcher/privacy/en.html)** | What is collected, and why |
 | **[Terms](https://capybaba.io/policy/launcher/terms/en.html)** | Terms of use |

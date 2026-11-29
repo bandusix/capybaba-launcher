@@ -17,7 +17,7 @@
 
 **நீங்கள் பார்க்கும் அனைத்தும், ஒரே அமைதியான இடத்தில்.**
 
-📦 **[⬇️ APK](../../../releases/latest)**
+📦 **[⬇️ APK](../../../raw/main/apk/CapybabaLauncher.apk)**
 
 [capybaba.io/launcher](https://capybaba.io/launcher) · [தனியுரிமை](https://capybaba.io/policy/launcher/privacy/en.html) · info@capybaba.io
 
@@ -66,8 +66,8 @@
 
 ## 📦 APK
 
-- [⬇️ APK](../../../releases/latest)
-- [Releases](../../../releases)
+- [⬇️ APK](../../../raw/main/apk/CapybabaLauncher.apk)
+- [📁 APK](../../../tree/main/apk)
 - அமைப்புகள் › இயல்பு முகப்பாக அமை
 
 ---

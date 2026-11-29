@@ -17,7 +17,7 @@
 
 **మీరు చూసేదంతా, ఒకే ప్రశాంతమైన స్థలంలో.**
 
-📦 **[⬇️ APK](../../../releases/latest)**
+📦 **[⬇️ APK](../../../raw/main/apk/CapybabaLauncher.apk)**
 
 [capybaba.io/launcher](https://capybaba.io/launcher) · [గోప్యత](https://capybaba.io/policy/launcher/privacy/en.html) · info@capybaba.io
 
@@ -66,8 +66,8 @@
 
 ## 📦 APK
 
-- [⬇️ APK](../../../releases/latest)
-- [Releases](../../../releases)
+- [⬇️ APK](../../../raw/main/apk/CapybabaLauncher.apk)
+- [📁 APK](../../../tree/main/apk)
 - సెట్టింగ్‌లు › డిఫాల్ట్ హోమ్‌గా సెట్ చేయండి
 
 ---

@@ -17,7 +17,7 @@
 </div>
 <!-- lang:end -->
 
-> 📦 **[下载最新版 APK](../../../releases/latest)**  
+> 📦 **[下载最新版 APK](../../../raw/main/apk/CapybabaLauncher.apk)**  
 > 🌐 **官网：** **[capybaba.io/launcher](https://capybaba.io/launcher)**  
 > 🔒 **[隐私政策](https://capybaba.io/policy/launcher/privacy/en.html)** · **[使用条款](https://capybaba.io/policy/launcher/terms/en.html)**（英文）· ✉️ **info@capybaba.io**
 
@@ -113,9 +113,9 @@
 
 ## 📦 下载与安装
 
-**[⬇️ 下载最新版 APK](../../../releases/latest)** · **[全部版本](../../../releases)**
+**[⬇️ 下载最新版 APK](../../../raw/main/apk/CapybabaLauncher.apk)** · **[全部版本](../../../tree/main/apk)**
 
-Capybaba Launcher 以 APK 形式发布，每个新版本都会放在 Releases 页面。请在 **Assets** 里选择以 `.apk` 结尾的文件。GitHub 自动附带的 “Source code” 压缩包只包含这些说明页和图片，不含应用本身。
+Capybaba Launcher 以 APK 形式发布，每个新版本都会放进 [apk](../../../tree/main/apk) 目录：`CapybabaLauncher.apk` 始终是最新版，带版本号的文件是各个版本。
 
 ### 在电视上安装
 1. 用电视上的浏览器或文件管理器下载 APK，或用 U 盘拷到电视上。

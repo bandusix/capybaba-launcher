@@ -17,7 +17,7 @@
 
 **നിങ്ങൾ കാണുന്നതെല്ലാം, ഒരു ശാന്തമായ ഇടത്ത്.**
 
-📦 **[⬇️ APK](../../../releases/latest)**
+📦 **[⬇️ APK](../../../raw/main/apk/CapybabaLauncher.apk)**
 
 [capybaba.io/launcher](https://capybaba.io/launcher) · [സ്വകാര്യത](https://capybaba.io/policy/launcher/privacy/en.html) · info@capybaba.io
 
@@ -66,8 +66,8 @@
 
 ## 📦 APK
 
-- [⬇️ APK](../../../releases/latest)
-- [Releases](../../../releases)
+- [⬇️ APK](../../../raw/main/apk/CapybabaLauncher.apk)
+- [📁 APK](../../../tree/main/apk)
 - ക്രമീകരണങ്ങൾ › ഡിഫോൾട്ട് ഹോമായി സജ്ജമാക്കുക
 
 ---

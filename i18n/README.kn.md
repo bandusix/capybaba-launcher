@@ -17,7 +17,7 @@
 
 **ನೀವು ವೀಕ್ಷಿಸುವ ಎಲ್ಲವೂ, ಒಂದೇ ಶಾಂತ ಸ್ಥಳದಲ್ಲಿ.**
 
-📦 **[⬇️ APK](../../../releases/latest)**
+📦 **[⬇️ APK](../../../raw/main/apk/CapybabaLauncher.apk)**
 
 [capybaba.io/launcher](https://capybaba.io/launcher) · [ಗೌಪ್ಯತೆ](https://capybaba.io/policy/launcher/privacy/en.html) · info@capybaba.io
 
@@ -66,8 +66,8 @@
 
 ## 📦 APK
 
-- [⬇️ APK](../../../releases/latest)
-- [Releases](../../../releases)
+- [⬇️ APK](../../../raw/main/apk/CapybabaLauncher.apk)
+- [📁 APK](../../../tree/main/apk)
 - ಸೆಟ್ಟಿಂಗ್‌ಗಳು › ಡೀಫಾಲ್ಟ್ ಹೋಮ್ ಆಗಿ ಹೊಂದಿಸಿ
 
 ---

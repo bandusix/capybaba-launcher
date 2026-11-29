@@ -17,7 +17,7 @@
 
 **သင်ကြည့်နေသမျှအားလုံး တစ်နေရာတည်းတွင် တည်ငြိမ်စွာ။**
 
-📦 **[⬇️ APK](../../../releases/latest)**
+📦 **[⬇️ APK](../../../raw/main/apk/CapybabaLauncher.apk)**
 
 [capybaba.io/launcher](https://capybaba.io/launcher) · [ကိုယ်ရေးကိုယ်တာ](https://capybaba.io/policy/launcher/privacy/en.html) · info@capybaba.io
 
@@ -66,8 +66,8 @@
 
 ## 📦 APK
 
-- [⬇️ APK](../../../releases/latest)
-- [Releases](../../../releases)
+- [⬇️ APK](../../../raw/main/apk/CapybabaLauncher.apk)
+- [📁 APK](../../../tree/main/apk)
 - ဆက်တင်များ › မူလပင်မစာမျက်နှာအဖြစ် သတ်မှတ်ရန်
 
 ---

@@ -1,4 +1,4 @@
-# Publish the pages, images and release sync only. APKs go to Releases as assets; source never goes here.
+# Publish the pages, images, APKs and the APK sync only. App source never goes here.
 *
 !.gitignore
 !.gitattributes
@@ -8,5 +8,8 @@
 !README*.md
 !i18n/
 !images/
-!images/**
+!images/*/
+!images/*/*.webp
+!apk/
+!apk/*.apk
 .DS_Store

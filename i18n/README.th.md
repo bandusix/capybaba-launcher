@@ -17,7 +17,7 @@
 
 **ทุกสิ่งที่คุณดู รวมไว้ในที่เดียวอย่างสงบ**
 
-📦 **[⬇️ APK](../../../releases/latest)**
+📦 **[⬇️ APK](../../../raw/main/apk/CapybabaLauncher.apk)**
 
 [capybaba.io/launcher](https://capybaba.io/launcher) · [ความเป็นส่วนตัว](https://capybaba.io/policy/launcher/privacy/en.html) · info@capybaba.io
 
@@ -66,8 +66,8 @@
 
 ## 📦 APK
 
-- [⬇️ APK](../../../releases/latest)
-- [Releases](../../../releases)
+- [⬇️ APK](../../../raw/main/apk/CapybabaLauncher.apk)
+- [📁 APK](../../../tree/main/apk)
 - การตั้งค่า › ตั้งเป็นหน้าหลักเริ่มต้น
 
 ---

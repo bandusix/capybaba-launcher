@@ -17,7 +17,7 @@
 
 **ਜੋ ਵੀ ਤੁਸੀਂ ਦੇਖਦੇ ਹੋ, ਇੱਕ ਸ਼ਾਂਤ ਥਾਂ 'ਤੇ।**
 
-📦 **[⬇️ APK](../../../releases/latest)**
+📦 **[⬇️ APK](../../../raw/main/apk/CapybabaLauncher.apk)**
 
 [capybaba.io/launcher](https://capybaba.io/launcher) · [ਪਰਦੇਦਾਰੀ](https://capybaba.io/policy/launcher/privacy/en.html) · info@capybaba.io
 
@@ -66,8 +66,8 @@
 
 ## 📦 APK
 
-- [⬇️ APK](../../../releases/latest)
-- [Releases](../../../releases)
+- [⬇️ APK](../../../raw/main/apk/CapybabaLauncher.apk)
+- [📁 APK](../../../tree/main/apk)
 - ਸੈਟਿੰਗਾਂ › ਡਿਫੌਲਟ ਹੋਮ ਵਜੋਂ ਸੈੱਟ ਕਰੋ
 
 ---

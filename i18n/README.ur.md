@@ -19,7 +19,7 @@
 
 **جو کچھ آپ دیکھتے ہیں، ایک پرسکون جگہ میں۔**
 
-📦 **[⁦⬇️ APK⁩](../../../releases/latest)**
+📦 **[⁦⬇️ APK⁩](../../../raw/main/apk/CapybabaLauncher.apk)**
 
 [capybaba.io/launcher](https://capybaba.io/launcher) · [رازداری](https://capybaba.io/policy/launcher/privacy/en.html) · info@capybaba.io
 
@@ -68,8 +68,8 @@
 
 ## 📦 APK
 
-- [⁦⬇️ APK⁩](../../../releases/latest)
-- [Releases](../../../releases)
+- [⁦⬇️ APK⁩](../../../raw/main/apk/CapybabaLauncher.apk)
+- [⁦📁 APK⁩](../../../tree/main/apk)
 - ترتیبات › بطور ڈیفالٹ ہوم مقرر کریں
 
 ---
