@@ -66,8 +66,8 @@ jobs:
           mkdir -p apk
           cp "$new" "$file"
           cp "$new" apk/CapybabaLauncher.apk
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config user.name "bandusix"
+          git config user.email "27912176+bandusix@users.noreply.github.com"
           git add "$file" apk/CapybabaLauncher.apk
           git commit -q -m "Add Capybaba Launcher v$VERSION"
           git push -q
