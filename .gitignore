@@ -1,0 +1,7 @@
+# Publish the pages and images only. APKs go to Releases as assets; source never goes here.
+*
+!.gitignore
+!README*.md
+!images/
+!images/**
+.DS_Store
